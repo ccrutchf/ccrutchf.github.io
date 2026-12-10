@@ -14,4 +14,3 @@ Six years ago, I started out wanting to build sensors that could help us underst
 
 Thank you to my advisors, Curt Schurgers and Ryan Kastner, for years of guidance, and to my committee, Nick Antipa, Nikolay Atanasov, and Brice Semmens, for their questions and feedback. Thank you to everyone in Engineers for Exploration who worked on FishSense with me, to REEF and the volunteer divers who took our cameras into the water, and to the CCFRP scientists and anglers who let us onto their boats. Thank you to everyone who came out today, in person and on Zoom.
 
-And most of all, thank you to my wife and our three cats, who were there for every long night along the way.
