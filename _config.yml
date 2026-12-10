@@ -24,6 +24,7 @@ absolute_url: "https://ccrutchf.github.io"
 navbar-links:
   About Me: "aboutme"
   Publications: "publications"
+  CV: "assets/pdfs/Crutchfield_CV.pdf"
   # Resources:
   #   - Beautiful Jekyll: "https://beautifuljekyll.com"
   #   - Learn markdown: "https://www.markdowntutorial.com/"
@@ -297,6 +298,7 @@ exclude:
   - vendor/
   - flake.nix
   - flake.lock
+  - cv/
 
 plugins:
   - jekyll-paginate

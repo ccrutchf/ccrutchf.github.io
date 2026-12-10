@@ -289,3 +289,13 @@ publications.md
 # nix
 .bundle
 result
+
+# CV build outputs
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.fls
+cv/*.fdb_latexmk
+cv/main.pdf
+cv/publications.tex
+assets/pdfs/Crutchfield_CV.pdf

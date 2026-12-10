@@ -1,0 +1,316 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% "ModernCV" CV and Cover Letter
+% LaTeX Template
+% Version 1.1 (9/12/12)
+%
+% This template has been downloaded from:
+% http://www.LaTeXTemplates.com
+%
+% Original author:
+% Xavier Danaux (xdanaux@gmail.com)
+%
+% License:
+% CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
+%
+% Important note:
+% This template requires the moderncv.cls and .sty files to be in the same 
+% directory as this .tex file. These files provide the resume style and themes 
+% used for structuring the document.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[11pt,a4paper,sans]{moderncv} % Font sizes: 10, 11, or 12; paper sizes: a4paper, letterpaper, a5paper, legalpaper, executivepaper or landscape; font families: sans or roman
+\usepackage{standalone}
+\moderncvstyle{classic} % CV theme - options include: 'casual' (default), 'classic', 'oldstyle' and 'banking'
+\moderncvcolor{blue} % CV color - options include: 'blue' (default), 'orange', 'green', 'red', 'purple', 'grey' and 'black'
+
+
+\usepackage[scale=0.85]{geometry} % Reduce document margins
+%\setlength{\hintscolumnwidth}{3cm} % Uncomment to change the width of the dates column
+%\setlength{\makecvtitlenamewidth}{10cm} % For the 'classic' style, uncomment to adjust the width of the space allocated to your name
+
+%\usepackage[utf8]{inputenc}
+
+%\usepackage{booktabs}
+\usepackage{fontawesome}
+\usepackage{marvosym} % For cool symbols.
+%\usepackage{hyperref}
+
+
+
+%----------------------------------------------------------------------------------------
+%	NAME AND CONTACT INFORMATION SECTION
+%----------------------------------------------------------------------------------------
+
+\firstname{CHRISTOPHER} % Your first name
+\familyname{CRUTCHFIELD} % Your last name
+
+% All information in this block is optional, comment out any lines you don't need
+\title{Curriculum Vitae}
+\address{Department of ECE}{University of California San Diego}
+
+
+%\fax{(000) 111 1113}
+ 
+%\social{github}{stefano-bragaglia}
+\email{ccrutchf@ucsd.edu} 
+
+
+
+\homepage{ccrutchf.github.io}{ccrutchf.github.io}
+
+% social link \faGithub, \faSkype, \faLinkedin,\faStackExchange, and \faStackOverflow
+\extrainfo{
+    \faGithub\href{https://github.com/ccrutchf}{ github.com/ccrutchf} \quad
+    \faLinkedin\href{https://www.linkedin.com/in/chris-crutchfield}{ in/chris-crutchfield}
+    %\faSkype\href{https://skype.com/abc}{Skype}
+    }
+
+
+
+%\social[linkedin][www.linkedin.com]{name}
+% The first argument is %the url for the clickable link, the second argument is the url displayed in the %template - this allows special characters to be displayed such as the tilde in this %example
+
+\photo[70pt][0.3pt]{picture} % The first bracket is the picture height, the second is %the thickness of the frame around the picture (0pt for no frame)
+%\quote{Not Attention, Patience is all we need.}
+
+%----------------------------------------------------------------------------------------
+
+\newcommand{\cvdoublecolumn}[2]{%
+  \cvitem[.75em]{}{%
+    \begin{minipage}[t]{\listdoubleitemcolumnwidth}#1\end{minipage}%
+    \hfill%
+    \begin{minipage}[t]{\listdoubleitemcolumnwidth}#2\end{minipage}%
+    }%
+}
+
+
+
+\newcommand\Colorhref[3][orange]{\href{#2}{\small\color{#1}#3}}
+
+
+% \newcommand{\cvreference}[7]{%
+%     \textbf{#1}\newline% Name
+%     \ifthenelse{\equal{#2}{}}{}{\addresssymbol~#2\newline}%
+%     \ifthenelse{\equal{#3}{}}{}{#3\newline}%
+%     \ifthenelse{\equal{#4}{}}{}{#4\newline}%
+%     \ifthenelse{\equal{#5}{}}{}{#5\newline}%
+%     \ifthenelse{\equal{#6}{}}{}{\emailsymbol~\texttt{#6}\newline}%
+%     \ifthenelse{\equal{#7}{}}{}{\phonesymbol~#7}}
+
+\begin{document}
+
+\makecvtitle % Print the CV title
+
+
+
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+
+\section{Summary}
+\cvitem{}{Embedded systems and computer vision researcher who builds field systems from commodity hardware. Ported mainline Linux to the Google Tensor G2, writing drivers from clocks and storage through the GPU and TPU, extending Mesa's PanVK and OpenCL support, and reverse engineering the DarwiNN TPU, to turn repurposed Pixel phones into a compute cluster. Led FishSense, which measures fish with phones and consumer dive cameras for citizen science.}
+
+\section{Education}
+
+\cventry{2022--Dec 2026 :}{PhD, Intelligent Systems, Robotics, and Control}{Electrical \& Computer Engineering}{University of California San Diego}{}
+{\textit{Dissertation:} Designing for Citizen Science: Fish Length Measurement with Commercial Off-the-Shelf Hardware. Defended November 19, 2026. \newline
+Co-chairs: Curt Schurgers and Ryan Kastner. Committee: Nicholas Antipa, Nikolay Atanasov, Brice Semmens.}
+
+\cventry{2018--2022 :}{Master of Science, Intelligent Systems, Robotics, and Control}{Electrical \& Computer Engineering}{University of California San Diego}{}{BS/MS program, completed part-time alongside industry work; research with Engineers for Exploration from 2019 and the Kastner Research Group from 2020. Admitted to the PhD program by petition.}
+%{Advanced exposure to various areas of computer science along with a one and half year research project on Reversible Logic Synthesis.}
+%\cvitem{CGPA :}{7.96/10}
+\cventry{2015--2018 :}{Bachelor of Science, Computer Engineering}{Electrical \& Computer Engineering}{University of California San Diego}{}{}
+%{Comprehensive exposure to the core areas of Computer Science along with a final year project on Data-mining}
+%\cvitem{CGPA :}{7.36/10}
+% \cventry{2008 :}{Higher Secondary Examination}{Belmuri Union Institution}{Belmuri}{}{ Mathematics, Physics, Chemistry, Biology, English, Bengali}
+% {}
+% \cvitem{Percentage :}{81.2 \%}
+% \cventry{2006 :}{Secondary Examination}{Belmuri Union Institution}{Belmuri}{}{ Mathematics, Physical Science, Life Science, Geography, History, English, Bengali}
+% {}
+% \cvitem{Percentage :}{90.8 \%}
+
+
+
+
+
+%----------------------------------------------------------------------------------------
+%	PUBLICATION SECTION
+%----------------------------------------------------------------------------------------
+
+
+\section{Publications}
+% Generated from ../publications.bib by generate_publications.py.
+\input{publications}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+%----------------------------------------------------------------------------------------
+%	WORK EXPERIENCE SECTION
+%----------------------------------------------------------------------------------------
+
+\section{Research Experience}
+\subsection{University of California San Diego}
+\cventry{2023 -- present}{\textit{Repurposed smartphone compute cluster}}{}{}{}
+{\begin{itemize}
+\item Built and operate a 40-phone Kubernetes cluster of repurposed Google Pixel phones (Tensor SoCs) running native Linux with a Debian userland in place of Android. Code: {\Colorhref{https://github.com/junkyard-computing}{github.com/junkyard-computing}}.
+\item \textbf{Mainline Linux on Tensor G2.} Brought up mainline Linux (v7.3) on the Pixel Fold (gs201), building on the upstream gs101 effort; the phone is fully functional on mainline with a Debian userland (the production cluster still runs the Android kernel). Wrote 170+ kernel commits across the GPU (Panthor), display (DRM, panel self-refresh), UFS, CPU, clocks, regulators, power, charging and fuel gauge (MAX77759, MAX1720x), thermal, USB, and the TPU; preparing to upstream.
+\item \textbf{Edge TPU (DarwiNN).} Reverse engineered the Tensor TPU's command interface and DarwiNN executable format. Wrote a clean-room mainline DRM accel driver for it in Rust, plus a native Rust inference runtime whose outputs match Google's closed runtime byte for byte.
+\item \textbf{Mesa.} Added Mali-G710 support to Panfrost and PanVK (Vulkan) and enabled Rusticl (OpenCL) on the phones; improved the Valhall shader compiler for LLM compute shaders (rematerialization, spilling, register-pressure-aware unrolling, subgroup operations). Upstreaming planned.
+\item \textbf{Fleet tooling.} Built the Debian boot-image pipeline (debootstrap, dracut, CI), an A/B over-the-air updater and boot-slot control for Linux on Pixels (reverse engineered from Google's boot HAL), and a UART-driven harness for unattended kernel iteration with automatic rollback.
+\item Running large mixture-of-experts LLMs on a single phone by streaming experts from flash, with the CPU, GPU, and TPU working together.
+\item Earlier, ran Ubuntu virtual machines on Android 14 under pKVM and crosvm (custom arm64 kernels, gVisor vsock networking) to evaluate Kubernetes on phones.
+\end{itemize}}
+\cvitem{Co-Advisor :}{\textbf{Dr. Ryan Kastner}, \textit{Professor, Department of Computer Science \& Engineering}, University of California San Diego ({\Colorhref{http://kastner.ucsd.edu/} {\textit{Dr. Ryan Kastner's Website}}})}
+\cvitem{Co-Advisor :}{\textbf{Dr. Pat Pannuto}, \textit{Associate Professor, Department of Computer Science \& Engineering}, University of California San Diego ({\Colorhref{https://patpannuto.com/} {\textit{Dr. Pat Pannuto's Website}}})}
+
+
+\cventry{2022 -- 2026}{\textit{FishSense: camera-based fish length measurement for citizen science}}{}{}{}
+{\begin{itemize}
+\item \textbf{FishSense Mobile:} iOS app (Dart/Flutter) that measures fork length on deck from one photo using the phone's LiDAR, entirely on-device; within $\pm$2\,cm on average of length-board measurements on CCFRP catch-and-release surveys. Led a team of REU and summer research undergraduates.
+\item \textbf{FishSense Lite:} underwater length measurement with a consumer dive camera and dive laser, used by REEF volunteers in the SMILE program with no scientist present. Co-inventor on the resulting patent application.
+\item Calibration with commodity items (bricks at home, a dive slate on site) instead of specialized gear, and automated labeling to replace hours of manual work per dive.
+\end{itemize}}
+\cvitem{Co-Advisor :}{\textbf{Dr. Ryan Kastner}, \textit{Professor, Department of Computer Science \& Engineering}, University of California San Diego ({\Colorhref{http://kastner.ucsd.edu/} {\textit{Dr. Ryan Kastner's Website}}})}
+\cvitem{Co-Advisor :}{\textbf{Dr. Curt Schurgers}, \textit{Teaching Professor, Department of Electrical \& Computer Engineering}, University of California San Diego ({\Colorhref{https://jacobsschool.ucsd.edu/people/profile/curt-schurgers} {\textit{Dr. Curt Schurgers's Website}}})}
+
+
+\cventry{2019 -- 2023}{\textit{Tracked baboons using a drone-based computer vision platform}}{}{}{}
+{Developed an algorithm for tracking baboon troops and other moving objects from a camera with three degrees-of-freedom.
+}
+\cvitem{Co-Advisor :}{\textbf{Dr. Ryan Kastner}, \textit{Professor, Department of Computer Science \& Engineering}, University of California San Diego ({\Colorhref{http://kastner.ucsd.edu/} {\textit{Dr. Ryan Kastner's Website}}})}
+\cvitem{Co-Advisor :}{\textbf{Dr. Curt Schurgers}, \textit{Teaching Professor, Department of Electrical \& Computer Engineering}, University of California San Diego ({\Colorhref{https://jacobsschool.ucsd.edu/people/profile/curt-schurgers} {\textit{Dr. Curt Schurgers's Website}}})}
+
+
+
+
+\cventry{Jan -- Sept 2018}{\textit{Virtual reality for distributed software project management}}{Immersive Visualization Lab}{}{}{Designed a VR Kanban board in Unity3D (Oculus Rift, Google Daydream) so distributed teams could manage projects together, backed by a .NET Core server integrating Trello, Team Foundation Server, and Jira; set up CI/CD and Docker deployment for the client and server.}
+\cvitem{Advisor :}{\textbf{Dr. Jürgen P. Schulze}, \textit{Adjunct Professor, Department of Computer Science \& Engineering}, University of California San Diego ({\Colorhref{http://web.eng.ucsd.edu/~jschulze/} {\textit{Dr. Jürgen P. Schulze's Web-page}}})}
+
+\cventry{2015 -- 2017}{\textit{Developed a system for testing rat reward systems}}{}{}{}{Developed an Arduino Due-based system which controls solenoids, lick sensors, and LEDs to test for rat delayed gratification by controlling access to non-bitter water. }
+\cvitem{Advisor :}{\textbf{Dr. Pamela Reinagel}, \textit{Associate Professor, Department of Neurobiology}, University of California San Diego ({\Colorhref{https://www.ratrix.org/} {\textit{Dr. Pamela Reinagel's Web-page}}})}
+
+
+
+
+
+
+
+
+
+%----------------------------------------------------------------------------------------
+%	INDUSTRY EXPERIENCE
+%----------------------------------------------------------------------------------------
+
+\section{Industry Experience}
+\cventry{Sept 2016 -- Apr 2022}{Software Engineer}{LightStream (Truist Bank)}{San Diego, CA}{}
+{\begin{itemize}
+\item Architected the incremental migration of production websites from AngularJS to Angular (Angular Elements, Web Components, Webpack, TypeScript) and from ASP.NET MVC to ASP.NET Core.
+\item Designed a loosely coupled content management system architecture on Angular Elements, and improved page-load performance and SEO.
+\end{itemize}}
+\cventry{May 2013 -- Sept 2016}{Software Engineer}{TriTech Software Systems}{San Diego, CA}{}
+{\begin{itemize}
+\item Built and maintained public-safety software: WPF 911 telephony and computer-aided dispatch (CAD) applications, and an iOS client (Objective-C) with a C\# server.
+\item Rebuilt deployment for the company's flagship product as a WiX Windows Installer; built internal project-tracking web applications (ASP.NET MVC, KnockoutJS, SSRS/SSAS).
+\end{itemize}}
+
+%----------------------------------------------------------------------------------------
+%	Fellowships \& Awards
+%----------------------------------------------------------------------------------------
+
+\section{Fellowships \& Awards}
+
+\cvitem{2023 -- 2025}{\textit{\textbf{Naval Innovation, Science \& Engineering Center (NISEC) Fellowship}} from the University of California San Diego NISEC Office.  Inaugural and twice award winner.  Funded by the Office of Naval Research.}
+\cvitem{2024}{\textit{\textbf{Transdisciplinary Collaboration Award}} (inaugural), Jacobs School of Engineering Research Expo, for FishSense.}
+\cvitem{2024}{\textit{\textbf{CA CARES Research Award}}, UC San Diego Office of Innovation and Commercialization, for FishSense.}
+\cvitem{2024}{\textit{\textbf{Finalist}}, Triton Innovation Challenge, for FishSense.}
+
+%----------------------------------------------------------------------------------------
+%	Programs
+%----------------------------------------------------------------------------------------
+
+\section{Programs}
+
+\cventry{Summer 2024}{\textit{NSF I-Corps Regional Program}}{Desert and Pacific Region Hub}{}{}{Conducted customer discovery interviews for commercializing FishSense.}
+\cventry{Oct 2023 -- Dec 2023}{\textit{Innovating for National Security (i4NS)}}{}{}{}{Learned about interacting with the military and how to position a product and business for the military acquisition.  Worked with a regional ocean test range to help them reduce the operating overhead for mammal strike prevention.}
+
+
+%----------------------------------------------------------------------------------------
+%	Academic achievements
+%----------------------------------------------------------------------------------------
+
+
+
+
+
+%----------------------------------------------------------------------------------------
+%	COMPUTER SKILLS SECTION
+%----------------------------------------------------------------------------------------
+
+\section{Computer skills}
+
+\cvitem{Languages}{C, C++, Rust, Python, Go, Dart, Swift, C\#, Java, CUDA, OpenCL, T-SQL, JavaScript/TypeScript, MATLAB}
+\cvitem{Systems}{Linux kernel (arm64, mainline and Android, Rust-for-Linux, DRM/accel, device tree, driver bring-up), Mesa (Panfrost, PanVK, Rusticl), reverse engineering, KVM/pKVM, crosvm, Debian, Docker, Kubernetes, Nix}
+\cvitem{Mobile}{Flutter, iOS, Android (rooting, fastboot, adb)}
+\cvitem{Data Science}{Numpy, Numba, PyTorch, Pandas, Ray.io, Matplotlib, OpenCV}
+\cvitem{Web}{HTML 5, CSS/SCSS/Less, Knockout, Angular/AngularJS, React, Gulp, Node, WebAssembly, WebGPU}
+\cvitem{Database}{MSSQL, SQLite, Firebase, PostgreSQL}
+\cvitem{Scripting}{PowerShell, Bash}
+\cvitem{CI/CD}{GitHub Actions, Azure DevOps, TeamCity, Octopus Deploy, Docker, Drone}
+\cvitem{Graphics}{OpenGL, Unity}
+
+
+%----------------------------------------------------------------------------------------
+%	Position of Responsibility SECTION
+%----------------------------------------------------------------------------------------
+
+\section{Leadership \& Mentoring}
+\cventry{2022 -- Summer 2026}{FishSense Project Lead}{}{Engineers for Exploration, University of California San Diego}{}{}
+\cventry{2019 -- 2023}{Baboons on the Move Project Lead}{}{Engineers for Exploration, University of California San Diego}{}{}
+\cventry{2019 -- present}{Undergraduate research mentor}{}{University of California San Diego}{}{Mentored roughly 100 undergraduate researchers across the phone compute cluster, FishSense, and Baboons on the Move.}
+
+
+%----------------------------------------------------------------------------------------
+%	Teaching Assistantship SECTION
+%----------------------------------------------------------------------------------------
+
+\section{Teaching Assistantships}
+\cventry{Sum 2026 :}{WES 237B: Software for Embedded Systems}{}{University of California San Diego}{16 students}{}
+\cventry{Winter 2026 :}{CSE 160: Introduction to Parallel Computing}{}{University of California San Diego}{318 students}{}
+\cventry{Sum 2025 :}{ECE 15: Engineering Computation}{}{University of California San Diego}{26 students}{}
+\cventry{Spring 2025 :}{CSE 237D: Design Automation and Prototyping for Embedded Systems}{}{University of California San Diego}{22 students}{}
+\cventry{Winter 2025 :}{CSE 160: Introduction to Parallel Computing}{}{University of California San Diego}{$\sim$250 students}{}
+\cventry{Sum 2024 :}{WES 237B: Software for Embedded Systems}{}{University of California San Diego}{10 students}{}
+\cventry{Winter 2024 :}{CSE 160: Introduction to Parallel Computing}{}{University of California San Diego}{231 students}{}
+\cventry{Sum 2023 :}{WES 237B: Software for Embedded Systems}{}{University of California San Diego}{13 students}{}
+\cventry{Fall 2022 :}{ECE 15: Engineering Computation}{}{University of California San Diego}{247 students}{}
+\cventry{Sum 2022 :}{WES 237B: Software for Embedded Systems}{}{University of California San Diego}{7 students}{}
+\cventry{Spring 2022 :}{CSE 145: Embedded System Design Project}{}{University of California San Diego}{$\sim$30 students}{}
+\cventry{Spring 2022 :}{CSE 237D: Design Automation and Prototyping for Embedded Systems}{}{University of California San Diego}{32 students}{}
+\cventry{Spring 2021 :}{ECE 15: Engineering Computation}{}{University of California San Diego}{100 students}{}
+\cventry{Winter 2021 :}{ECE 15: Engineering Computation}{}{University of California San Diego}{153 students}{}
+\cventry{Fall 2020 :}{ECE 35: Introduction to Analog Design}{}{University of California San Diego}{284 students, two sections}{}
+\cventry{Spring 2020 :}{ECE 35: Introduction to Analog Design}{}{University of California San Diego}{169 students}{}
+
+
+
+
+
+
+\end{document}
